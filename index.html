@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Unified Rocks Consultancy</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="logo-favicon.png">
+
+</head>
+<body>
+
+<header>
+    <nav>
+        <div>
+            <img src="logo-navbar.png" alt="Unified Rocks Consultancy Logo">
+            <h1>UNIFIED ROCKS CONSULTANCY</h1>
+        </div>
+
+    <!-- HAMBURGER -->
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <ul id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+<!-- HERO -->
+  <section id="section_1">
+    <div>
+      <h2>Unified Rocks Consultancy</h2>
+      <h5>Strategic Real Estate & Corporate Advisory</h5>
+      <h3>Building Value. Managing Risk. Delivering Confidence.</h3>
+      <h4>
+        Independent real estate advisory firm offering transparent,
+        compliant, and strategic consulting services.
+      </h4>
+
+      <button id="contact_us_button" onclick="openForm()">
+        Contact Us Now
+      </button>
+    </div>
+  </section>
+</header>
+
+<!-- CONTACT FORM MODAL -->
+<div id="formModal">
+  <div class="form-box">
+    <span class="close" onclick="closeForm()">×</span>
+    <h2>Get in Touch</h2>
+
+  <form action="https://formspree.io/f/xaqenegw" method="POST">
+
+  <input type="text" name="name" placeholder="Your Name" required>
+
+  <input type="email" name="email" placeholder="Your Email" required>
+    <input type="tel" name="phone" placeholder="Your Phone Number">
+
+  <textarea name="message" placeholder="Your Requirement" required></textarea>
+
+  <!-- Honeypot spam protection -->
+  <input type="text" name="_gotcha" style="display:none">
+
+  <!-- Redirect after submit -->
+  <input type="hidden" name="_redirect" value="thankyou.html">
+
+  <button type="submit">Send Message</button>
+
+</form>
+
+  </div>
+</div>
+<main>
+
+<section>
+  <h2>Our Services</h2>
+  <ul>
+    <li><b>Real Estate Advisory</b></li>
+    <li>Property evaluation & feasibility analysis</li>
+    <li>Residential & commercial advisory</li>
+    <li>Market research and location analysis</li>
+    <li>Investment structuring & exit planning</li>
+
+    <li><b>Transaction & Deal Advisory</b></li>
+    <li>Buy-side and sell-side advisory</li>
+    <li>Negotiation support</li>
+    <li>Due diligence coordination</li>
+    <li>Documentation & compliance assistance</li>
+
+    <li><b>Corporate & Institutional Consulting</b></li>
+    <li>Corporate real estate strategy</li>
+    <li>Asset optimization & portfolio planning</li>
+    <li>Land acquisition advisory</li>
+    <li>Leasing and expansion planning</li>
+  </ul>
+</section>
+
+<section id="section_4">
+  <h2>Why Unified Rocks Consultancy</h2>
+  <ul>
+    <li>Transparent and ethical advisory</li>
+    <li>Structured and analytical approach</li>
+    <li>Strong market and regulatory understanding</li>
+    <li>Strict client confidentiality</li>
+    <li>Focus on long-term asset performance</li>
+  </ul>
+  <h3>We advise with responsibility — analysis over assumptions.</h3>
+</section>
+
+<section>
+  <h2>Legal Disclaimer & Compliance</h2>
+
+  <div class="legal">
+    <h3>General Disclaimer</h3>
+    <p>
+      Unified Rocks Consultancy is an independent real estate advisory firm.
+      We do not provide legal, tax, or statutory advice.
+    </p>
+
+    <h3>No Guarantee</h3>
+    <p>
+      Real estate investments are subject to market risks.
+      Past performance does not guarantee future results.
+    </p>
+
+    <h3>Jurisdiction</h3>
+    <p>
+      All disputes are subject to Indian law and jurisdiction.
+    </p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <p>
+    © 2026 Unified Rocks Consultancy. All Rights Reserved.<br>
+    Real Estate Advisory & Consulting Services<br>
+    <a href="privacy.html">Privacy Policy</a>
+  </p>
+  <small>
+    Unified Rocks Consultancy acts solely as an advisory firm and does not provide legal or statutory services.
+  </small>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
